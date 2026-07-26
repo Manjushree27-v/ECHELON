@@ -1,0 +1,67 @@
+.background{
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:-10;
+
+    background:#050608;
+
+    overflow:hidden;
+
+}
+
+/* faint engineering grid */
+
+.grid{
+
+    position:absolute;
+
+    inset:0;
+
+    background-image:
+
+        linear-gradient(rgba(0,200,255,.015) 1px, transparent 1px),
+
+        linear-gradient(90deg, rgba(0,200,255,.015) 1px, transparent 1px);
+
+    background-size:60px 60px;
+
+}
+
+/* top glow */
+
+.glow{
+
+    position:absolute;
+
+    width:500px;
+
+    height:500px;
+
+    border-radius:50%;
+
+    filter:blur(120px);
+
+}
+
+.glow1{
+
+    background:#00C8FF22;
+
+    top:-150px;
+
+    left:-150px;
+
+}
+
+.glow2{
+
+    background:#00C8FF22;
+
+    bottom:-150px;
+
+    right:-150px;
+
+}

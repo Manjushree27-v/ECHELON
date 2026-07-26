@@ -1,0 +1,257 @@
+.prizes{
+
+    position:relative;
+
+    min-height:100vh;
+
+    margin-top:-20px;
+
+    padding:100px 0 120px;
+
+    background:transparent;
+
+    overflow:hidden;
+
+}
+
+.prizes::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background-image:url("../../assets/background/prizes-bg.png");
+
+    background-size:cover;
+
+    background-position:center 0%;
+
+    background-repeat:no-repeat;
+
+    opacity:1;
+    filter:brightness(.92);
+
+    z-index:0;
+
+}
+
+.prizes::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:linear-gradient(
+
+        to bottom,
+
+        rgba(2,6,12,1) 0%,
+
+        rgba(2,6,12,.90) 12%,
+
+        rgba(2,6,12,.60) 40%,
+
+        rgba(2,6,12,.60) 70%,
+
+        rgba(2,6,12,.92) 100%
+
+    );
+
+    z-index:0;
+
+}
+
+.prizes-content{
+
+    position:relative;
+
+    z-index:2;
+
+    width:1200px;
+
+    margin:auto;
+
+    text-align:center;
+
+}
+
+.section-tag{
+
+    color:#00D9FF;
+
+    font-family:'Orbitron',sans-serif;
+
+    letter-spacing:4px;
+
+    font-size:15px;
+
+}
+
+.prizes h2{
+
+    margin-top:18px;
+
+    font-family:'Orbitron',sans-serif;
+
+    font-size:62px;
+
+    color:#FFFFFF;
+
+    text-shadow:
+    0 0 12px rgba(255,255,255,.18);
+
+    line-height:1.1;
+
+}
+
+.prizes-description{
+
+    width:700px;
+
+    margin:30px auto;
+
+    color:#E8EEF6;
+
+    text-shadow:
+    0 0 8px rgba(0,0,0,.65);
+
+    font-size:20px;
+
+    line-height:1.8;
+
+}
+
+.prize-pool{
+
+    margin-top:20px;
+
+}
+
+.prize-pool span{
+
+    font-family:"DigitalNumbers";
+
+    font-size:120px;
+
+    color:#00D9FF;
+
+    text-shadow:
+        0 0 10px rgba(0,217,255,.35),
+        0 0 22px rgba(0,217,255,.25);
+}
+
+.prize-pool p{
+
+    margin-top:15px;
+
+    font-family:'Rajdhani',sans-serif;
+
+    letter-spacing:4px;
+
+    color:#8FDFFF;
+
+}
+
+.prize-cards{
+
+    width:1100px;
+
+    margin:70px auto 0;
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:35px;
+
+}
+
+.prize-card{
+
+    position:relative;
+
+    padding:40px;
+
+    background:rgba(5,10,18,.42);
+
+    backdrop-filter:blur(12px);
+
+    border:1px solid rgba(0,217,255,.18);
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    transition:.35s;
+
+}
+
+.prize-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:2px;
+
+    background:#00D9FF;
+
+    box-shadow:
+        0 0 18px rgba(0,217,255,.45);
+
+}
+
+.prize-card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#00D9FF;
+
+    box-shadow:
+        0 0 28px rgba(0,217,255,.18);
+
+}
+
+.prize-card h3{
+
+    font-family:'Orbitron',sans-serif;
+
+    color:white;
+
+    font-size:24px;
+
+    letter-spacing:2px;
+
+    margin-bottom:22px;
+
+}
+
+.prize-card p{
+
+    font-family:'Rajdhani',sans-serif;
+
+    color:#C9D7E4;
+
+    font-size:20px;
+
+    line-height:1.7;
+
+}
+
+.prize-card span{
+
+    color:#00D9FF;
+
+    font-weight:700;
+
+}

@@ -1,0 +1,113 @@
+.pcb{
+
+    position:absolute;
+
+    inset:0;
+
+    pointer-events:none;
+
+}
+
+.line{
+
+    position:absolute;
+
+    background:#00C8FF22;
+
+}
+
+.h1{
+
+    width:320px;
+
+    height:2px;
+
+    top:18%;
+
+    left:8%;
+
+}
+
+.h2{
+
+    width:260px;
+
+    height:2px;
+
+    bottom:18%;
+
+    right:10%;
+
+}
+
+.v1{
+
+    width:2px;
+
+    height:200px;
+
+    top:18%;
+
+    left:25%;
+
+}
+
+.v2{
+
+    width:2px;
+
+    height:220px;
+
+    bottom:18%;
+
+    right:25%;
+
+}
+
+.node{
+
+    position:absolute;
+
+    width:8px;
+
+    height:8px;
+
+    border-radius:50%;
+
+    background:#00C8FF;
+
+    box-shadow:0 0 12px #00C8FF;
+
+}
+
+.n1{
+
+    top:18%;
+
+    left:8%;
+
+}
+
+.n2{
+
+    top:18%;
+
+    left:25%;
+
+}
+
+.n3{
+
+    bottom:18%;
+
+    right:10%;
+
+}
+
+.n4{
+
+    bottom:18%;
+
+    right:25%;
+
+}

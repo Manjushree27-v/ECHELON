@@ -1,0 +1,191 @@
+.about{
+
+    position:relative;
+
+    min-height:100vh;
+
+    background-image:url("../../assets/background/about-lab.png");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    display:flex;
+    align-items:center;
+
+    padding-top:140px;
+    margin-top:-40px;
+
+    overflow:hidden;
+}
+
+.about::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(2,6,12,.93) 0%,
+            rgba(2,6,12,.88) 28%,
+            rgba(2,6,12,.58) 55%,
+            rgba(2,6,12,.15) 78%,
+            rgba(2,6,12,0) 100%
+        );
+
+    z-index:1;
+
+}
+
+.about::after{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:0;
+
+    right:0;
+
+    height:180px;
+
+    background:linear-gradient(
+        #02060c 0%,
+        rgba(2,6,12,.92) 40%,
+        transparent 100%
+    );
+
+    z-index:2;
+
+}
+
+.about-content{
+
+    position:relative;
+    z-index:3;
+
+    width:1300px;
+
+    max-width:90%;
+
+    margin:0 auto;
+
+}
+.section-tag{
+
+    color:#00D9FF;
+
+    font-size:15px;
+
+    letter-spacing:4px;
+
+    margin-bottom:20px;
+
+    font-family:'Orbitron',sans-serif;
+
+}
+
+.about h2{
+
+    font-family:'Orbitron',sans-serif;
+
+    color:white;
+
+    font-size:62px;
+
+    line-height:1.05;
+
+    max-width:650px;
+
+    margin-bottom:28px;
+
+}
+
+.about-description{
+
+    width:760px;
+
+    max-width:100%;
+
+    color:#BFC9D6;
+
+    line-height:1.8;
+
+    font-size:21px;
+
+    margin-bottom:55px;
+
+}
+
+.about-cards{
+
+    display:flex;
+
+    gap:34px;
+
+    margin-top:55px;
+
+    flex-wrap:wrap;
+
+}
+
+.about-card{
+
+    width:270px;
+
+    min-height:200px;
+
+    padding:28px;
+
+    border-radius:18px;
+
+    border:1px solid rgba(0,200,255,.14);
+
+    background:rgba(5,12,20,.35);
+
+    backdrop-filter:blur(5px);
+
+    transition:all .35s ease;
+
+}
+
+.about-card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#00D9FF;
+
+    box-shadow:
+        0 0 15px rgba(0,217,255,.18),
+        0 0 35px rgba(0,217,255,.08);
+
+}
+
+.about-card h3{
+
+    font-family:'Orbitron',sans-serif;
+
+    font-size:20px;
+
+    color:white;
+
+    margin-bottom:18px;
+
+    letter-spacing:1px;
+
+}
+
+.about-card p{
+
+    font-size:16px;
+
+    color:#BFC9D6;
+
+    line-height:1.8;
+
+}

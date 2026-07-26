@@ -1,0 +1,329 @@
+.healthcare{
+
+    min-height:100vh;
+
+    background:#02060c;
+
+    padding-top:90px;
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.healthcare-hero{
+
+    position:relative;
+
+    width:100%;
+
+    height:320px;
+
+    overflow:hidden;
+
+}
+
+.healthcare-hero::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:linear-gradient(
+
+        transparent 65%,
+
+        #02060c 100%
+
+    );
+
+}
+
+.healthcare-hero img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    filter:brightness(.45);
+
+}
+
+.healthcare-overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:flex-start;
+
+    padding-top:50px;
+
+    align-items:center;
+
+    text-align:center;
+
+    background:linear-gradient(
+
+        rgba(2,6,12,.45),
+
+        rgba(2,6,12,.65),
+
+        rgba(2,6,12,.92)
+
+    );
+
+}
+
+.healthcare-tag{
+
+    color:#00D9FF;
+
+    font-family:'Orbitron',sans-serif;
+
+    letter-spacing:4px;
+
+    font-size:16px;
+
+    margin-bottom:18px;
+
+}
+
+.healthcare-overlay h1{
+
+    font-family:'Orbitron',sans-serif;
+
+    color:white;
+
+    font-size:60px;
+
+    margin-bottom:25px;
+
+}
+
+.healthcare-subtitle{
+
+    max-width:760px;
+    width:90%;
+
+    color:#d4e6f5;
+
+    font-size:22px;
+
+    line-height:1.8;
+
+}
+
+.healthcare-content{
+
+    width:min(1200px,90%);
+
+    margin:20px auto 120px;
+
+}
+
+.content-heading{
+
+    font-family:'Orbitron',sans-serif;
+
+    color:#00D9FF;
+
+    font-size:22px;
+
+    letter-spacing:5px;
+
+    margin-bottom:35px;
+
+}
+
+.section-title{
+
+    font-family:'Orbitron',sans-serif;
+
+    color:#00D9FF;
+
+    font-size:28px;
+
+    letter-spacing:5px;
+
+    margin-bottom:35px;
+
+}
+
+.section-divider{
+
+    width:100%;
+
+    height:1px;
+
+    margin:70px 0;
+
+    background:linear-gradient(
+
+        to right,
+
+        transparent,
+
+        rgba(0,217,255,.8),
+
+        transparent
+
+    );
+
+}
+
+.focus-item{
+
+    color:white;
+
+    font-size:22px;
+
+    padding-left:28px;
+
+    position:relative;
+
+}
+
+.focus-item::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    top:12px;
+
+    width:10px;
+
+    height:10px;
+
+    border-radius:50%;
+
+    background:#00D9FF;
+
+    box-shadow:0 0 12px #00D9FF;
+
+}
+
+.section-text{
+
+    color:#D7E5F2;
+
+    font-size:22px;
+
+    line-height:2;
+
+    text-align:justify;
+
+    margin-bottom:35px;
+
+}
+
+.tech-list{
+
+    color:#D7E5F2;
+
+    font-size:22px;
+
+    line-height:2;
+
+    padding-left:35px;
+
+}
+
+.tech-list li{
+
+    margin-bottom:10px;
+
+}
+
+.register-section{
+
+    text-align:center;
+
+    padding:10px 0 40px;
+
+}
+
+.register-section h2{
+
+    font-family:'Orbitron',sans-serif;
+
+    color:white;
+
+    font-size:48px;
+
+    margin-bottom:25px;
+
+}
+
+.register-section p{
+
+    max-width:760px;
+    width:90%;
+
+    margin:0 auto 45px;
+
+    color:#D7E5F2;
+
+    font-size:22px;
+
+    line-height:1.8;
+
+}
+
+.register-btn{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-decoration:none !important;
+
+    background:#18C8F7;
+
+    color:#02131F;
+
+    padding:20px 55px;
+
+    border-radius:14px;
+
+    font-family:'Orbitron',sans-serif;
+
+    font-size:18px;
+
+    font-weight:700;
+
+    border:none;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    box-shadow:0 0 25px rgba(24,200,247,.45);
+
+}
+
+.register-btn:hover{
+
+    text-decoration:none !important;
+
+    color:#02131F;
+
+    transform:translateY(-5px);
+
+    box-shadow:0 0 45px rgba(24,200,247,.85);
+
+}
