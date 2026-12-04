@@ -72,7 +72,7 @@ export default function About() {
 
                         <p>
                             Embedded Systems, IoT,
-                            Robotics and AI, VLSI, Communication Systems.
+                            Robotics, AI, VLSI and Communication Systems.
                         </p>
 
                     </div>

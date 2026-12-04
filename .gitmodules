@@ -1,0 +1,3 @@
+[submodule "backend/echelon-backend"]
+    path = backend/echelon-backend
+    url = https://github.com/Manjushree27-v/echelon-backend.git
